@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dce9df"/><stop offset="1" stop-color="#f5f1e4"/></linearGradient>
+  <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#c5ded6" stop-opacity=".48"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+  <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#748d69"/><stop offset="1" stop-color="#3f624e"/></linearGradient>
+  <radialGradient id="peony"><stop stop-color="#fff2df"/><stop offset=".65" stop-color="#e9a8a3"/><stop offset="1" stop-color="#bf7780"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="28"/></filter>
+ </defs>
+ <rect width="1440" height="1000" fill="url(#sky)"/>
+ <circle cx="1150" cy="210" r="155" fill="#fff5d4" opacity=".5" filter="url(#soft)"/>
+ <path d="M0 0h1440v890H0z" fill="url(#glass)"/>
+ <path d="M0 720Q350 654 720 713t720 0v287H0z" fill="#e6e9d9"/>
+ <g stroke="#789287" stroke-opacity=".42" fill="none" stroke-width="8">
+  <path d="M85 900V305Q85 92 300 92h840q215 0 215 213v595"/><path d="M180 901V308q0-118 120-118h840q120 0 120 118v593M85 367h1270M85 624h1270"/><path d="M389 100v790M720 96v797M1052 99v793" stroke-width="4"/>
+ </g>
+ <g fill="#fff" opacity=".62"><path d="M308 336q0 20 11 20t11-20v-23q-11 9-22 0z"/><path d="M338 365q0 17 10 17t10-17v-20q-10 8-20 0z"/><path d="M1101 317q0 18 10 18t10-18v-20q-10 8-20 0z"/><path d="M1131 354q0 18 10 18t10-18v-20q-10 8-20 0z"/><path d="M1261 412q0 14 8 14t8-14v-16q-8 6-16 0z"/></g>
+ <g fill="#617d68" font-family="Arial,sans-serif" font-size="13" letter-spacing="2"><text x="96" y="77">THE GLASSHOUSE</text><text x="1160" y="77">A GIFT IN FULL BLOOM</text></g>
+ <path d="M96 104h1248" stroke="#799286" stroke-opacity=".38"/>
+ <g font-family="Georgia,serif"><text x="139" y="256" font-size="14" fill="#718778" letter-spacing="4">A QUIET PLACE TO WANDER</text><text x="139" y="332" font-size="57" fill="#334c3e">Stay a little.</text><text x="139" y="391" font-size="57" fill="#a36f66" font-style="italic">The garden is yours.</text><text x="139" y="434" font-size="17" fill="#647366">Touch the rain on the glass,</text><text x="139" y="460" font-size="17" fill="#647366">then meet the flowers inside.</text></g>
+ <g><rect x="139" y="501" width="207" height="51" rx="25" fill="#587563"/><text x="243" y="533" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">OPEN THE DOOR  ↗</text></g>
+ <g stroke="#7a9474" stroke-width="10" stroke-linecap="round" fill="none"><path d="M690 847Q689 644 695 498M780 850Q766 649 750 557M882 845Q845 633 811 487M584 850Q631 667 651 563M984 847Q912 672 877 575"/></g>
+ <g fill="url(#leaf)"><path d="M686 724q-119-69-119-13 44 62 119 33q14 49 79 20-22-66-79-55z"/><path d="M782 738q105-107 133-55-31 67-116 83q-43-39-82-42 2-57 49-51z"/><path d="M624 791q-83-51-113-20 29 52 100 51m250-26q87-47 129-18-29 59-108 49"/></g>
+ <g fill="url(#peony)" stroke="#b8767a" stroke-width="2">
+  <ellipse cx="705" cy="470" rx="30" ry="76" transform="rotate(-48 705 470)"/><ellipse cx="750" cy="470" rx="30" ry="76" transform="rotate(48 750 470)"/><ellipse cx="728" cy="451" rx="28" ry="75"/><ellipse cx="697" cy="500" rx="30" ry="70" transform="rotate(-85 697 500)"/><ellipse cx="760" cy="500" rx="30" ry="70" transform="rotate(85 760 500)"/><circle cx="728" cy="485" r="39" fill="#d8888a"/>
+  <ellipse cx="638" cy="560" rx="23" ry="57" transform="rotate(-45 638 560)"/><ellipse cx="675" cy="555" rx="23" ry="57" transform="rotate(45 675 555)"/><ellipse cx="656" cy="540" rx="21" ry="53"/><circle cx="656" cy="565" r="25" fill="#f0b6aa"/>
+  <ellipse cx="800" cy="550" rx="23" ry="57" transform="rotate(-45 800 550)"/><ellipse cx="837" cy="545" rx="23" ry="57" transform="rotate(45 837 545)"/><ellipse cx="818" cy="530" rx="21" ry="53"/><circle cx="818" cy="555" r="25" fill="#f0b6aa"/>
+ </g>
+ <g fill="#9ca6c9" stroke="#7986aa"><circle cx="581" cy="650" r="18"/><circle cx="601" cy="634" r="18"/><circle cx="618" cy="654" r="18"/><circle cx="598" cy="672" r="17"/><circle cx="883" cy="654" r="18"/><circle cx="903" cy="638" r="18"/><circle cx="920" cy="658" r="18"/><circle cx="899" cy="676" r="17"/></g>
+ <g fill="#eb9c62"><path d="M851 388q-44-77 11-115 31 48-11 115zm10 6q12-83 76-74-7 57-76 74zm-5 10q-12-79-68-78 1 56 68 78z"/><circle cx="856" cy="400" r="12"/><path d="M858 402l37-31m-38 31-34-36" stroke="#6e513f" stroke-width="3"/></g>
+ <g fill="#fffaf0"><path d="M538 808q0 28 17 28t17-28v-17q-17 12-34 0z"/><path d="M568 827q0 25 15 25t15-25v-16q-15 11-30 0z"/><path d="M913 811q0 26 16 26t16-26v-17q-16 12-32 0z"/></g>
+ <g fill="#b5d9d1" stroke="#87aaa2" stroke-width="1.5"><path d="M470 286l-8 42 14-5 10 17 7-50z"/><path d="M1010 248l-7 40 14-5 9 17 8-48z"/><path d="M1218 550l-6 35 12-4 9 15 7-43z"/></g>
+ <g transform="translate(390 691)"><circle r="42" fill="#fff" fill-opacity=".7" stroke="#789286"/><path d="M-7 3h14l-2 18h-10z" fill="#8fa48c"/><path d="M-17 0l17 8L17 0M-15 -7l15 9L15-7" stroke="#8fa48c" stroke-width="4" fill="none"/><text x="0" y="60" text-anchor="middle" fill="#617b6c" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">DRAG TO WIPE</text></g>
+ <rect x="1138" y="860" width="175" height="54" rx="27" fill="#fff" fill-opacity=".65" stroke="#8ba094"/><text x="1225" y="893" text-anchor="middle" fill="#526f5f" font-family="Arial,sans-serif" font-size="13">↻  TURN THE BOUQUET</text>
+ <text x="720" y="952" text-anchor="middle" fill="#788779" font-family="Georgia,serif" font-style="italic" font-size="16">listen closely — the garden has little secrets</text>
+</svg>

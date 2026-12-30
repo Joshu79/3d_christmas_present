@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+ <defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f9dfc5"/><stop offset="1" stop-color="#f3b9a8"/></linearGradient>
+  <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#9fc28e"/><stop offset="1" stop-color="#557f67"/></linearGradient>
+  <radialGradient id="flowerpink"><stop stop-color="#ffefd0"/><stop offset=".55" stop-color="#f3999c"/><stop offset="1" stop-color="#d56e82"/></radialGradient>
+  <radialGradient id="flowerblue"><stop stop-color="#edf5ff"/><stop offset="1" stop-color="#869bd2"/></radialGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="15"/></filter>
+ </defs>
+ <rect width="1440" height="1000" fill="url(#bg)"/>
+ <circle cx="1217" cy="151" r="80" fill="#fff0bd" opacity=".8"/>
+ <g fill="#e78d7e" opacity=".24"><circle cx="190" cy="262" r="52"/><circle cx="228" cy="244" r="38"/><circle cx="1123" cy="278" r="68"/></g>
+ <g fill="#594d51" font-family="Arial,sans-serif" font-size="13" letter-spacing="2"><text x="88" y="76">THE FIVE FLOWER QUEST</text><text x="1194" y="76">A GARDEN TO EXPLORE  ✿</text></g>
+ <path d="M88 101h1264" stroke="#725f57" stroke-opacity=".28"/>
+ <g font-family="Georgia,serif" text-anchor="middle"><text x="720" y="168" font-size="15" fill="#806353" letter-spacing="4">YOUR LITTLE ADVENTURE</text><text x="720" y="233" font-size="53" fill="#483d43">Find the flowers.</text><text x="720" y="290" font-size="53" fill="#b65e6e" font-style="italic">Collect the moments.</text></g>
+ <g><rect x="490" y="321" width="460" height="50" rx="25" fill="#fff8ec" fill-opacity=".64" stroke="#9a7366" stroke-opacity=".4"/><text x="522" y="352" fill="#645653" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">FLOWERS FOUND</text><g fill="#d17578"><circle cx="673" cy="346" r="8"/><circle cx="703" cy="346" r="8"/></g><g fill="none" stroke="#bd9181"><circle cx="733" cy="346" r="8"/><circle cx="763" cy="346" r="8"/><circle cx="793" cy="346" r="8"/></g><text x="899" y="352" text-anchor="end" fill="#645653" font-family="Arial,sans-serif" font-size="13">2 / 5</text></g>
+ <path d="M0 692Q170 599 355 655T711 642t374 21 355-22v359H0z" fill="url(#hill)"/>
+ <path d="M0 817Q228 733 410 786t349-15 350 29 331-35v235H0z" fill="#668c69"/>
+ <path d="M0 901Q193 846 398 885t363-5 350-11 329 0v131H0z" fill="#557e63"/>
+ <ellipse cx="728" cy="785" rx="441" ry="67" fill="#344f47" opacity=".22" filter="url(#shadow)"/>
+ <path d="M562 827Q611 701 650 553M702 852Q707 699 722 483M834 834Q803 675 790 541M495 829Q570 697 588 624M927 828Q862 695 854 613" fill="none" stroke="#416c52" stroke-width="12" stroke-linecap="round"/>
+ <g fill="#8db275"><path d="M628 730q-120-65-131-8 54 64 136 30q21 43 78 18-29-62-83-51z"/><path d="M783 730q93-102 132-52-27 69-113 83q-47-34-89-38 2-56 48-52z"/><path d="M563 788q-69-55-111-25 30 58 105 51m320-26q91-50 129-14-24 54-106 48z"/></g>
+ <g fill="url(#flowerpink)" stroke="#ba6375" stroke-width="2"><ellipse cx="697" cy="506" rx="28" ry="72" transform="rotate(-45 697 506)"/><ellipse cx="741" cy="506" rx="28" ry="72" transform="rotate(45 741 506)"/><ellipse cx="720" cy="486" rx="26" ry="70"/><ellipse cx="690" cy="533" rx="27" ry="65" transform="rotate(-84 690 533)"/><ellipse cx="751" cy="533" rx="27" ry="65" transform="rotate(84 751 533)"/><circle cx="720" cy="516" r="36" fill="#dc8a8b"/></g>
+ <g fill="url(#flowerblue)" stroke="#7c89b5"><circle cx="539" cy="676" r="19"/><circle cx="560" cy="660" r="18"/><circle cx="578" cy="679" r="18"/><circle cx="556" cy="697" r="17"/><circle cx="871" cy="677" r="19"/><circle cx="892" cy="660" r="18"/><circle cx="910" cy="680" r="18"/><circle cx="889" cy="698" r="17"/></g>
+ <g fill="#ee985d" stroke="#a65c4f" stroke-width="2"><path d="M812 438q-51-70 3-112 33 47-3 112zm8 2q18-78 77-65-10 57-77 65zm-12 6q-22-77-75-68 7 56 75 68z"/><circle cx="812" cy="455" r="11"/></g>
+ <g fill="#fff1ed" stroke="#bd777b"><path d="M473 797q0 28 16 28t16-28v-17q-16 12-32 0z"/><path d="M501 816q0 26 15 26t15-26v-16q-15 11-30 0z"/><path d="M935 791q0 28 16 28t16-28v-17q-16 12-32 0z"/></g>
+ <g fill="#da835f"><path d="M626 447q-27-51 11-76 22 34-11 76zm8 1q13-55 54-46-7 40-54 46zm-7 5q-16-54-54-48 6 40 54 48z"/><circle cx="626" cy="465" r="8"/></g>
+ <g fill="#514840" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">
+  <g><rect x="296" y="524" width="139" height="37" rx="18" fill="#fff8ee" fill-opacity=".86"/><text x="365" y="548" text-anchor="middle">TIGER LILY  ✓</text></g>
+  <g><rect x="976" y="572" width="148" height="37" rx="18" fill="#fff8ee" fill-opacity=".86"/><text x="1050" y="596" text-anchor="middle">HYDRANGEA  ✓</text></g>
+  <g><rect x="296" y="716" width="157" height="37" rx="18" fill="#fff8ee" fill-opacity=".78"/><text x="375" y="740" text-anchor="middle">LILY OF THE VALLEY</text></g>
+  <g><rect x="1012" y="728" width="112" height="37" rx="18" fill="#fff8ee" fill-opacity=".78"/><text x="1068" y="752" text-anchor="middle">PEONY</text></g>
+ </g>
+ <g fill="#ffe5a2"><path d="M285 469l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/><path d="M1115 480l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><circle cx="1082" cy="438" r="4"/><circle cx="347" cy="785" r="4"/></g>
+ <g transform="translate(1083 407)"><ellipse cx="0" cy="0" rx="15" ry="7" fill="#fff3df" transform="rotate(-24)"/><ellipse cx="18" cy="0" rx="15" ry="7" fill="#fff3df" transform="rotate(24 18 0)"/><path d="M8-2v15" stroke="#765845" stroke-width="2"/><circle cx="8" cy="-4" r="3" fill="#765845"/></g>
+ <g><rect x="593" y="885" width="254" height="57" rx="28" fill="#f9e6c6"/><text x="720" y="921" text-anchor="middle" fill="#664a45" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">UNLOCK YOUR LETTER  🔒</text></g>
+ <text x="720" y="970" text-anchor="middle" fill="#e3d8b8" font-family="Georgia,serif" font-style="italic" font-size="16">three more blooms are waiting to be found</text>
+</svg>

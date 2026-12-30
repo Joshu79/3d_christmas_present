@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+ <defs>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fbf4e8"/><stop offset="1" stop-color="#f1e5d0"/></linearGradient>
+  <linearGradient id="stem" x2="1" y2="1"><stop stop-color="#657b54"/><stop offset="1" stop-color="#9b9b69"/></linearGradient>
+  <radialGradient id="rose"><stop stop-color="#fff1db"/><stop offset=".55" stop-color="#eb9fa3"/><stop offset="1" stop-color="#bd677b"/></radialGradient>
+  <radialGradient id="blue"><stop stop-color="#e5e6fa"/><stop offset="1" stop-color="#929cc8"/></radialGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+ </defs>
+ <rect width="1440" height="1000" fill="url(#paper)"/>
+ <path d="M0 0h1440v18H0zM0 982h1440v18H0z" fill="#c6a979" opacity=".65"/>
+ <path d="M28 28h1384v944H28z" fill="none" stroke="#bca47a" stroke-opacity=".5"/>
+ <g fill="#546347" font-family="Georgia,serif"><text x="86" y="84" font-size="24" letter-spacing="2">THE LITTLE GARDEN</text></g>
+ <g fill="#857b68" font-family="Arial,sans-serif" font-size="13" letter-spacing="2"><text x="1160" y="80">A GIFT FOR YOU  ✿</text></g>
+ <path d="M91 120H1349" stroke="#cbbb9c"/>
+ <g text-anchor="middle" font-family="Georgia,serif">
+  <text x="720" y="199" font-size="15" fill="#92774e" letter-spacing="5">TURN THE PAGE, FIND A FLOWER</text>
+  <text x="720" y="268" font-size="54" fill="#394b39">A little garden</text>
+  <text x="720" y="326" font-size="54" fill="#a86768" font-style="italic">made just for you.</text>
+  <text x="720" y="365" font-size="17" fill="#7e796d">A small world of blooms, surprises, and things I wanted to say.</text>
+ </g>
+ <ellipse cx="720" cy="752" rx="365" ry="58" fill="#5b6448" opacity=".16" filter="url(#shadow)"/>
+ <path d="M627 827Q665 720 680 526M711 843Q717 705 720 467M804 830Q767 680 758 535M578 815Q638 700 649 593M860 817Q795 702 791 588" fill="none" stroke="url(#stem)" stroke-width="13" stroke-linecap="round"/>
+ <g fill="#788a5c" stroke="#586c49" stroke-width="2">
+  <path d="M661 715Q556 658 572 610Q653 619 670 693Q741 658 759 683Q742 744 681 742Z"/>
+  <path d="M763 742Q847 648 888 675Q869 744 778 765Q718 694 696 684Q708 636 750 653Z"/>
+  <path d="M634 773Q544 745 531 704Q591 699 651 748ZM799 778Q868 749 913 767Q874 814 815 804Z"/>
+ </g>
+ <g fill="url(#rose)" stroke="#b96371" stroke-width="2">
+  <ellipse cx="696" cy="492" rx="29" ry="78" transform="rotate(-47 696 492)"/><ellipse cx="741" cy="492" rx="29" ry="78" transform="rotate(47 741 492)"/><ellipse cx="720" cy="472" rx="28" ry="75"/><ellipse cx="690" cy="520" rx="29" ry="70" transform="rotate(-85 690 520)"/><ellipse cx="751" cy="520" rx="29" ry="70" transform="rotate(85 751 520)"/><circle cx="720" cy="504" r="39" fill="#d28186"/>
+  <ellipse cx="610" cy="570" rx="24" ry="58" transform="rotate(-46 610 570)"/><ellipse cx="649" cy="566" rx="24" ry="58" transform="rotate(45 649 566)"/><ellipse cx="630" cy="550" rx="23" ry="55"/><circle cx="630" cy="575" r="26" fill="#f0b0a5"/>
+  <ellipse cx="789" cy="570" rx="24" ry="58" transform="rotate(-46 789 570)"/><ellipse cx="828" cy="566" rx="24" ry="58" transform="rotate(45 828 566)"/><ellipse cx="809" cy="550" rx="23" ry="55"/><circle cx="809" cy="575" r="26" fill="#f0b0a5"/>
+ </g>
+ <g fill="url(#blue)" stroke="#8189b1" stroke-width="1.5">
+  <circle cx="557" cy="648" r="20"/><circle cx="578" cy="633" r="18"/><circle cx="594" cy="655" r="20"/><circle cx="574" cy="671" r="18"/><circle cx="548" cy="672" r="16"/>
+  <circle cx="879" cy="652" r="20"/><circle cx="899" cy="638" r="18"/><circle cx="916" cy="658" r="20"/><circle cx="894" cy="677" r="18"/><circle cx="870" cy="677" r="16"/>
+ </g>
+ <g fill="#fffaf0" stroke="#bab095" stroke-width="1.5">
+  <path d="M527 767q0 29 17 29t17-29v-17q-17 12-34 0z"/><path d="M555 786q0 27 16 27t16-27v-17q-16 12-32 0z"/><path d="M879 780q0 28 17 28t17-28v-17q-17 12-34 0z"/><path d="M906 760q0 28 16 28t16-28v-17q-16 12-32 0z"/>
+ </g>
+ <g fill="#c48b46"><circle cx="720" cy="504" r="8"/><circle cx="630" cy="575" r="5"/><circle cx="809" cy="575" r="5"/></g>
+ <g fill="#60714f" font-family="Georgia,serif" font-style="italic" font-size="17"><text x="427" y="559" transform="rotate(-12 427 559)">tap to wake</text><text x="936" y="655" transform="rotate(9 936 655)">a little surprise</text></g>
+ <g fill="#e7ba64"><path d="M414 602l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/><path d="M1014 520l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><circle cx="1005" cy="586" r="4"/></g>
+ <g transform="translate(986 423)"><ellipse cx="0" cy="0" rx="15" ry="7" fill="#fff4dd" transform="rotate(-24)"/><ellipse cx="18" cy="0" rx="15" ry="7" fill="#fff4dd" transform="rotate(24 18 0)"/><path d="M8-2v15" stroke="#7a6041" stroke-width="2"/><circle cx="8" cy="-4" r="3" fill="#7a6041"/></g>
+ <g><rect x="610" y="884" width="220" height="52" rx="26" fill="#556849"/><text x="720" y="916" text-anchor="middle" fill="#fff9ef" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">EXPLORE THE GARDEN  →</text></g>
+ <text x="720" y="957" text-anchor="middle" fill="#988d77" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">MOVE YOUR CURSOR OVER THE FLOWERS</text>
+</svg>
